@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+  
+  body {
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #651C27;
+    color: #FFF8ED;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF8ED;
+}
+::-webkit-scrollbar-thumb {
+  background: #651C27;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8A1E37;
+}
+
+/* Subtle Golden Border Glow & Accents */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F3E8CE 0%, #C9A45C 50%, #9B7735 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #DFCA94 0%, #C9A45C 50%, #A67C34 100%);
+}
+
+.maroon-gradient-bg {
+  background: linear-gradient(145deg, #651C27 0%, #440F18 100%);
+}
+
+.luxury-pattern {
+  background-color: #651C27;
+  background-image: radial-gradient(rgba(201, 164, 92, 0.15) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.cream-pattern {
+  background-color: #FFF8ED;
+  background-image: radial-gradient(rgba(101, 28, 39, 0.05) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
